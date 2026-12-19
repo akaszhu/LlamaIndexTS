@@ -89,6 +89,12 @@ export function metadataDictToNode(
   switch (nodeType) {
     case "IndexNode":
       return jsonToNode(nodeObj, ObjectType.INDEX);
+    case "Document":
+      return jsonToNode(nodeObj, ObjectType.DOCUMENT);
+    case "ImageNode":
+      return jsonToNode(nodeObj, ObjectType.IMAGE);
+    case "ImageDocument":
+      return jsonToNode(nodeObj, ObjectType.IMAGE_DOCUMENT);
     default:
       return jsonToNode(nodeObj, ObjectType.TEXT);
   }
